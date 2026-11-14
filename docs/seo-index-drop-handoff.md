@@ -251,6 +251,14 @@ Daisuke の指摘（ansel-adams は残り kenta-cobayashi EN は落ちた＝競�
 - **「登録数は気にしなくていい」は撤回**（旧ドメイン最大約130枚を下回った）
 - データ：`photography history/GSC/1109/`（Drilldown＝重複9枚、Validation＝クロール済み-未登録709枚）
 
+## ★2026-11-14 本文を厚くする作業キュー（1人1ファイル）
+
+- 11月のSEO選定は 11/10 の定期実行がデータ取得で止まっていたため、11/14 に手動で作成（`photography history/seo-watch/reports/report-2026-11-10.md`）。**GSC が使えないので Bing 主軸**
+- 0913バッチ（5名）の判定＝neutral。update＋IndexNow 直後の週に Bing で一時的に大露出（9/14週の Bing 急増の正体）したが持続せず
+- **作業キュー＝`photography history/seo-watch/測定-2026-11/`**（リポジトリ外）。`00-README.md`＋14人分（01 strand〜14 eileen-quinlan）。
+  各ファイルに いまの状態・検索から読み取れること・ページの記載照合・補強点・素材依頼文・記録欄
+- 進め方：素材が来たら1人ずつ update（試験A中なので一度に1人）。01〜04（書き直し試験）は着手前に「Bグループ」をやるか Daisuke に確認
+
 ---
 
 ## 残っている仮説
