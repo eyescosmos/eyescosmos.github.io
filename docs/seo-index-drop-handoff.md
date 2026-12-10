@@ -259,6 +259,12 @@ Daisuke の指摘（ansel-adams は残り kenta-cobayashi EN は落ちた＝競�
   各ファイルに いまの状態・検索から読み取れること・ページの記載照合・補強点・素材依頼文・記録欄
 - 進め方：素材が来たら1人ずつ update（試験A中なので一度に1人）。01〜04（書き直し試験）は着手前に「Bグループ」をやるか Daisuke に確認
 
+## ★2026-12-10 積みタスク追加（Bing Webmaster Tools の Recommendations より）
+
+- **EN写真家12枚の meta description が名前だけ**（作り漏れ）：marey / riis / frederick-h-evans / marville / an-my-le / annan / barbara-probst / eugenesmith / jean-luc-moulene / simone-nieweg / cameron / lee-miller。
+  本文の要約（JA description の英訳基準）に直す。本文は触らない。cameron は作業キュー02と同時
+- 同レポートの「Title too long（70ページ・主に EN）」は**見送り**（title/meta 一括改善は 2026-08-14 に効果なしと決着・試験A中）。「被リンク不足」は既知
+
 ---
 
 ## 残っている仮説
