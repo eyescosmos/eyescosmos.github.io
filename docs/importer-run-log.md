@@ -4334,3 +4334,11 @@ metmuseum.org は HTTP 429 を返すことがあり、作業中の自動確認�
 - **sitemap**：1,028 → **1,025**。削除はこの3URLのみ、追加0。lastmod 89件が 2026-09-19（0919バッチ／JSON-LD修復のコミット日）へ更新＝前回生成後のコミット分で正常。worktree 3件は残存しているが混入0。
 - **検証**：`check_content_loss.py` OK、`preflight.py` OK。IndexNow は送らない（Bingは無傷のため不要・引き継ぎ書どおり）。
 - **wall-time**：（Daisuke記入）
+
+## 2026-12-29 — 運動ページ「ストレート写真」JA/EN の書き直し（軽量）
+
+- **種別 / 範囲**：other / `movements/ストレート写真.html`・`en/movements/straight-photography.html`。概要・核心命題・§01〜§03・§SRC を差し替え、「写真家一覧へ」「トップへ戻る」を追加。素材は ChatGPT、確認と組み込みは Claude。
+- **手作業点**：右側の写真家数 10→12 と Caponigro の抜けを補完。出典 *14 を MoMA works/56478（作品データのみ）から works/50989（本文の根拠になる解説あり）へ差し替え。
+- **出典の確認**：15件中8件は直接 200。Met 4・MoMA 2・NGA 1 は自動取得を拒否するため、検索結果に出る掲載内容で照合（ページそのものは開いていない）。
+- **検証**：`check_content_loss.py` OK、`preflight.py` OK。PC・スマホ表示とボタン2つの動作を確認（出典リンク差し替え前）。
+- **wall-time**：（Daisuke記入）
