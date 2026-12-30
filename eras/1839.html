@@ -686,6 +686,16 @@ button { font-family: inherit; cursor: pointer; background: transparent; border:
   .er-cards .pc-body__cta { display: none !important; }
 }
 
+
+/* 年代ページのボタン */
+.era-jump { display:inline-block; width:fit-content; align-self:flex-start; justify-self:start; margin-top:4px; padding:10px 18px; background:var(--text-main); color:var(--bg); border:1px solid var(--text-main); font-family:var(--font-jp); font-weight:700; font-size:13px; letter-spacing:0.04em; text-decoration:none; }
+.era-jump:hover { background:var(--bg); color:var(--text-main); }
+#photographers { scroll-margin-top:20px; }
+@media (max-width: 760px) { #photographers { scroll-margin-top:140px; } }
+.page-top { position:fixed; right:20px; bottom:20px; z-index:50; padding:10px 14px; background:var(--text-main); color:var(--bg); border:1px solid var(--bg); font-family:var(--font-jp); font-weight:700; font-size:12px; letter-spacing:0.04em; text-decoration:none; opacity:0; visibility:hidden; transition:opacity .2s, visibility .2s; }
+.page-top.is-visible { opacity:1; visibility:visible; }
+.page-top:hover { background:var(--bg); color:var(--text-main); border-color:var(--text-main); }
+@media print { .era-jump, .page-top { display:none; } }
 </style>
 <template id="__bundler_thumbnail" data-bg-color="#fafaf5">
   <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
@@ -761,7 +771,7 @@ button { font-family: inherit; cursor: pointer; background: transparent; border:
       <span class="era-hero__meta-item">Period <strong>1839–1860s</strong></span>
       <span class="era-hero__meta-item">Movements <strong>3</strong></span>
       <span class="era-hero__meta-item">Vol <strong>ERA · 01</strong></span>
-    </div>
+    </div><a class="era-jump" href="#photographers">写真家一覧へ ↓</a>
   </div>
 </section>
 
@@ -833,7 +843,7 @@ button { font-family: inherit; cursor: pointer; background: transparent; border:
       </section>
 
       <!-- Photographers section -->
-      <section class="ph-section">
+      <section class="ph-section" id="photographers">
         <div class="ph-section__head">
           <div class="ph-section__title">
             <span class="ph-section__num">§ PH</span>
@@ -1292,7 +1302,7 @@ button { font-family: inherit; cursor: pointer; background: transparent; border:
             </div>
             <div class="ph-side-meta-row">
               <span class="ph-side-meta-key">Photographers</span>
-              <span class="ph-side-meta-val">13</span>
+              <span class="ph-side-meta-val">46</span>
             </div>
             <div class="ph-side-meta-row">
               <span class="ph-side-meta-key">Movements</span>
@@ -1428,5 +1438,7 @@ button { font-family: inherit; cursor: pointer; background: transparent; border:
   fetch('/card-data.json').then(function(r){return r.json();}).then(function(data){start(normalize(data.photographers||[]));}).catch(function(){});
 })();
 </script>
+<a class="page-top" href="#" data-nosnippet>↑ トップへ戻る</a>
+<script>(function(){var b=document.querySelector(".page-top");function f(){b.classList.toggle("is-visible",window.scrollY>700);}window.addEventListener("scroll",f,{passive:true});f();})();</script>
 </body>
 </html>
