@@ -1,0 +1,64 @@
+/* 年代ページの「背景から読む」部分（概要の下〜結論）。2026-12-30 1970年代ページから使用 */
+.era-jumps{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.era-jumps .era-jump{margin-top:0;display:inline-flex;align-items:center;min-height:44px;border-width:1.5px}
+.era-jumps .era-jump--sub{background:transparent;color:var(--text-main)}
+.era-jumps .era-jump:hover{background:var(--accent-h);color:var(--text-main)}
+.era-map{border:1.5px solid var(--border);background:var(--surface);list-style:none;margin:0;padding:0}
+.era-map li+li{border-top:1px solid var(--rule)}
+.era-map a{display:grid;grid-template-columns:28px 1.15fr 1fr 16px;gap:14px;align-items:center;padding:13px 22px;color:inherit;text-decoration:none;transition:background 120ms}
+.era-map a:hover{background:var(--accent-h)}
+.era-map b{font-family:var(--font-en);font-weight:900;font-size:20px;line-height:1;color:var(--accent-s)}
+.era-map strong{font-size:15px;font-weight:700;line-height:1.6;word-break:auto-phrase}
+.era-map span{font-size:14px;line-height:1.6;color:var(--text-sub)}
+.era-map i,.era-src i.era-src__go{font-style:normal}
+.era-bg{scroll-margin-top:20px}
+.era-bg .ph-section__title{align-items:center}
+.era-bg__n{font-family:var(--font-en);font-weight:900;font-size:40px;line-height:1;letter-spacing:-.04em;color:var(--accent-d);flex-shrink:0}
+.era-bg .ph-section__name,.era-end .ph-section__name{line-height:1.45;word-break:auto-phrase;margin:0}
+.ph-section__body .era-text{font-family:var(--font-se-jp);font-size:16px;line-height:2;color:var(--text-main);max-width:44em;margin:0}
+.era-text strong{font-weight:700}
+.era-text .sup-ref{font-family:var(--font-mo);font-size:.62em;line-height:0;vertical-align:super;white-space:nowrap}
+.era-text .sup-ref a{color:#1f4f8f;text-decoration:none}
+.era-who{border-top:1.5px solid var(--border);background:var(--surface-2)}
+.era-who__label{font-size:13px;font-weight:700;padding:12px 28px 0}
+.era-who__list{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));padding:12px 28px 24px;gap:12px}
+.era-who__list a{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--border-soft);padding:14px 16px;color:inherit;text-decoration:none;transition:border-color 120ms,background 120ms}
+.era-who__list a:hover{border-color:var(--border);background:var(--accent-h)}
+.era-who__name{word-break:keep-all;overflow-wrap:anywhere;font-weight:900;font-size:16px;line-height:1.45}
+.era-who__en{font-family:var(--font-se);font-style:italic;font-size:15px;line-height:1.4;color:var(--accent-a)}
+.era-who__list a:hover .era-who__en{color:var(--text-main)}
+.era-who__lede{font-size:13px;line-height:1.7;color:var(--text-sub);margin-top:8px}
+.era-src{border-top:1.5px solid var(--border);padding:12px 28px 16px}
+.era-src__label{font-size:13px;font-weight:700;margin-bottom:4px}
+.era-src ol{list-style:none;margin:0;padding:0}
+.era-src li{scroll-margin-top:20px}
+.era-src li+li{border-top:1px solid var(--rule)}
+.era-src li:target{background:var(--accent-h)}
+.era-src a{display:grid;grid-template-columns:28px 92px minmax(0,1fr) minmax(0,auto) 14px;gap:10px;align-items:baseline;padding:10px 0;font-size:14px;line-height:1.6;color:inherit;text-decoration:none}
+.era-src a:hover strong{text-decoration:underline;text-underline-offset:3px}
+.era-src small{font-size:12px;color:var(--text-sub)}
+.era-src strong{font-weight:500;color:#1f4f8f;overflow-wrap:anywhere}
+.era-src__n{font-family:var(--font-mo);font-size:11px;color:var(--text-sub)}
+.era-jump:focus-visible,.era-map a:focus-visible,.era-who a:focus-visible,.era-src a:focus-visible{outline:3px solid var(--accent-a);outline-offset:2px}
+@media (max-width:760px){
+ .era-jumps .era-jump{flex:1 1 140px;justify-content:center;padding:0 10px}
+ .era-map a{grid-template-columns:24px 1fr 14px;gap:2px 10px;padding:12px 14px}
+ .era-map b{grid-row:1/3}
+ .era-map strong{grid-column:2}
+ .era-map span{grid-column:2;grid-row:2;font-size:13px}
+ .era-map i{grid-column:3;grid-row:1/3}
+ .era-bg .ph-section__title{flex-direction:row;align-items:center;gap:14px}
+ .era-bg__n{font-size:34px}
+ .era-bg .ph-section__name,.era-end .ph-section__name{font-size:18px}
+ .ph-section__body .era-text{line-height:1.95}
+ .era-who__label{padding:12px 14px 0}
+ .era-who__list{grid-template-columns:1fr;padding:10px 14px 18px;gap:8px}
+ .era-src{padding:12px 14px 10px}
+ .era-src a{grid-template-columns:24px minmax(0,1fr) 14px;gap:0 8px}
+ .era-src a>*{grid-column:2}
+ .era-src a>.era-src__n{grid-column:1;grid-row:1}
+ .era-src a>i.era-src__go{grid-column:3;grid-row:1}
+ .era-bg,.era-src li{scroll-margin-top:140px}
+}
+@media (prefers-reduced-motion:reduce){.era-map a,.era-who__list a{transition:none}}
+@media print{.era-jumps{display:none}}
