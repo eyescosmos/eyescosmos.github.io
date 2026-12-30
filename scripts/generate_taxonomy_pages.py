@@ -2,7 +2,9 @@
 from __future__ import annotations
 
 import json
+import os
 import subprocess
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 import unicodedata
@@ -1960,7 +1962,22 @@ def render_site_directory_nav(
       </nav>"""
 
 
+def _refuse_overwrite():
+    """旧デザインの生成器。main() は年代・運動・国別の約260ページを上書きするので既定で拒否する。
+
+    COUNTRY_BASE_META を link_country_keywords.py が import しているため、ファイルは残す
+    （import だけならこのガードは動かない）。
+    """
+    if os.environ.get("ALLOW_LEGACY_TAXONOMY_GENERATOR") == "1":
+        return
+    print("🛑 REFUSED: 旧デザインの生成器です。年代・運動・国別の約260ページを巻き戻します。\n"
+          "  → 年代・運動ページは HTML 自身が正本（直接編集する）。国別は generate_country_pages(_en).py を使う。\n"
+          "  → 解除は使い捨ての複製の中だけ: ALLOW_LEGACY_TAXONOMY_GENERATOR=1", file=sys.stderr)
+    raise SystemExit(1)
+
+
 def main():
+    _refuse_overwrite()
     photographers = eval_js([
         "data/photographers.js",
         "data/photographers-manual-additions.js",

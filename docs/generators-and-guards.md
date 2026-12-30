@@ -737,3 +737,9 @@ python3 scripts/verify_bulk_regen.py --since HEAD \
 
 チリ追加（`611197549`）の66枚を後から検算 → **意図どおり66 / 新規2 / 意図の外0**。
 これは当時 監督が手で書いた照合と同じ結論で、その手作業を置き換えるのが本スクリプト。
+
+## 旧生成器 `generate_taxonomy_pages.py` の上書き防止（2026-12-30）
+
+`main()` は旧デザインで年代・運動・国別の JA/EN を上書きする（複製で実行し258ファイルの変更を実測。
+preflight は HARD FAIL で止めるが、未コミットの直しは失われる）。既定で `🛑 REFUSED`・終了コード1。
+`link_country_keywords.py` が `COUNTRY_BASE_META` を import しているので削除はしない（import は影響なし）。
