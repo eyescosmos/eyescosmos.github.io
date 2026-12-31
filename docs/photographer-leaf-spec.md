@@ -279,3 +279,11 @@ thesis は写真家の歴史的意義を述べる中核段落だが、評価が�
 
 **現行の本文節構成は上の「本文の構成」（4 節）が正。** 見出し語もそちらに従う。
 旧ルールの中身が要るときは `git show legacy-generators-2026-09-15:docs/photographer-leaf-spec.md`。
+
+## ページの並びと文字（2027-01-01〜・全写真家ページ共通）
+
+- 並び：名前の下にサイト紹介1行 → 目次（閉じた状態） → 概要 → この写真家が変えたこと → 本文 → §WORKS → §REL → §REF → §SRC。
+- 本文の文字と色は共通CSS `styles/photographer-type.css`（運動ページと同じ設定）。各ページの `<style>` より後に読み込む。
+- 新規ページを importer や `add_photographer.py` で作った後は、最後に必ず次を実行する（何度実行しても同じ結果。本文・リンク・出典は変えない）：
+  `python3 scripts/layout_photographer_pages.py photographers/<slug>.html en/photographers/<slug>.html`
+- 日本語の文末は「である・ている・する」でそろえる。「〜た。」を3文以上続けない。「〜だろう」「〜のか」「〜だ」で終えない。
