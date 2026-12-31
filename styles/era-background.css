@@ -15,10 +15,10 @@
 .era-bg .ph-section__title{align-items:center}
 .era-bg__n{font-family:var(--font-en);font-weight:900;font-size:40px;line-height:1;letter-spacing:-.04em;color:var(--accent-d);flex-shrink:0}
 .era-bg .ph-section__name,.era-end .ph-section__name{line-height:1.45;word-break:auto-phrase;margin:0}
-.ph-section__body .era-text{font-family:var(--font-se-jp);font-size:16px;line-height:2;color:var(--text-main);max-width:44em;margin:0}
+.ph-section__body .era-text{font-family:var(--font-se-jp);font-size:16px;line-height:1.95;color:var(--text-sub);max-width:44em;margin:0}
 .era-text strong{font-weight:700}
 .era-text .sup-ref{font-family:var(--font-mo);font-size:.62em;line-height:0;vertical-align:super;white-space:nowrap}
-.era-text .sup-ref a{color:#1f4f8f;text-decoration:none}
+.era-text .sup-ref a{color:var(--text-mute);text-decoration:none}
 .era-who{border-top:1.5px solid var(--border);background:var(--surface-2)}
 .era-who__label{font-size:13px;font-weight:700;padding:12px 28px 0}
 .era-who__list{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));padding:12px 28px 24px;gap:12px}
@@ -50,7 +50,7 @@
  .era-bg .ph-section__title{flex-direction:row;align-items:center;gap:14px}
  .era-bg__n{font-size:34px}
  .era-bg .ph-section__name,.era-end .ph-section__name{font-size:18px}
- .ph-section__body .era-text{line-height:1.95}
+ .ph-section__body .era-text{line-height:1.9}
  .era-who__label{padding:12px 14px 0}
  .era-who__list{grid-template-columns:1fr;padding:10px 14px 18px;gap:8px}
  .era-src{padding:12px 14px 10px}
