@@ -1,0 +1,22 @@
+/* 写真家ページの本文の文字。運動ページ（movements/*.html）と同じ設定にそろえる。
+   各ページの <style> より後に読み込む。段落の空き（margin）はここでは変えない。 */
+#sec-01, #sec-02, #sec-03, #sec-04 { background: var(--surface); }
+.ph-abstract p, .ph-thesis__body { font-size: 16px; max-width: 44em; }
+.ph-section__name { font-size: 20px; }
+.ph-section__body { padding: 24px 28px 28px; }
+.essay { font-size: 16px; max-width: none; }
+.essay p { font-size: 16px; font-weight: 400; line-height: 1.95; color: var(--text-sub); }
+.essay a { color: var(--accent-s); border-bottom: 0; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; text-decoration-color: color-mix(in srgb, var(--accent-s) 35%, transparent); }
+.essay .sup-ref { margin-left: 2px; }
+.essay .sup-ref a { color: var(--text-mute); font-family: var(--font-mo); font-size: 10px; font-weight: 500; letter-spacing: 0; text-decoration: none; }
+.essay .sup-ref a:hover { color: var(--accent-a); }
+/* 名前の下のサイト紹介・出典の前書き */
+.ph-hero__about { margin: 0; font-family: var(--font-jp); font-size: 13px; line-height: 1.8; color: var(--text-sub); }
+.ph-src-note { margin: 0 0 18px; font-family: var(--font-se-jp); font-size: 14px; line-height: 1.85; color: var(--text-sub); max-width: 44em; }
+@media (max-width: 760px) {
+  .ph-section__body { padding: 24px 18px 28px; }
+  .ph-abstract p, .ph-thesis__body, .essay p { font-size: 15px; line-height: 1.9; letter-spacing: 0; text-align: left; }
+  .ph-hero__about { font-size: 12px; }
+  /* 固定ヘッダーに見出しが隠れないようにする */
+  .ph-section[id], .essay h3, .ph-cite { scroll-margin-top: 116px; }
+}

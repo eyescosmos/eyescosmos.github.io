@@ -38,7 +38,7 @@ BODY = {
         'desc': '「写真の座標」の制作方針。資料の収集と本文の執筆はAIが行い、構成と編集は管理人が行っています。'
                 '事実確認の方法と、記事を読むときに注意していただきたい点をまとめています。',
         'crumbs': '<em>SITE</em><span class="sep">/</span>コロフォン <span class="sep">·</span>Colophon '
-                  '<span class="sep">·</span>UPDATED&nbsp;<span class="updated-date">2026.08</span>',
+                  '<span class="sep">·</span>UPDATED&nbsp;<span class="updated-date">2027.01</span>',
         'art_label': 'DOCUMENT · コロフォン',
         'art_year': 'C<span>O</span>',
         'eyebrow': '§ — Editorial Policy — 制作方針',
@@ -46,7 +46,7 @@ BODY = {
         'period': 'Colophon',
         'lead': 'このページでは、写真の座標の記事がどのように作られているか、事実関係をどう確認しているか、'
                 'そして読むときに注意していただきたい点をまとめています。',
-        'meta_row': [('Updated', '2026.08'), ('Site', '写真の座標'), ('Type', 'Policy')],
+        'meta_row': [('Updated', '2027.01'), ('Site', '写真の座標'), ('Type', 'Policy')],
         'sec_name': '制作方針',
         'paras': [
             'このサイトの記事は、美術館・アーカイブ・専門資料をもとに作っています。資料の収集はAIが行い、'
@@ -58,6 +58,11 @@ BODY = {
             '<strong>こうした工程を経てなお、事実に誤りが残っている可能性があります。</strong>'
             '特に年代・地名・人名の表記、作品の制作年や所蔵先は誤りの生じやすい箇所です。'
             '調査や執筆など、正確さが必要な用途で参照される場合は、必ず §SRC の一次資料でご確認ください。',
+            '作品の画像は掲載していません。多くの作品は著作権で保護されており、所蔵機関が公開している画像で'
+            '見ていただくのが確かだからです。写真家ページの「作品を見る」から、美術館などの公式ページを開けます。'
+            'このサイトが力を入れているのは、一つの資料やサイトに頼らず、美術館、大学、新聞や雑誌、論文、本人の言葉など、'
+            '立場の異なるサイトを国や言語をまたいで横断し、さまざまな論旨を一つのページにまとめることです。'
+            '見方が一致する点だけでなく食い違う点も示しながら、その表現がその時代になぜ生まれたのかを読み解きます。',
         ],
     },
     'en': {
@@ -66,7 +71,7 @@ BODY = {
                 'are done by AI; the structure and editing are handled by the site’s editor. '
                 'How facts are checked, and what to keep in mind when reading.',
         'crumbs': '<em>SITE</em><span class="sep">/</span>Colophon '
-                  '<span class="sep">·</span>UPDATED&nbsp;<span class="updated-date">2026.08</span>',
+                  '<span class="sep">·</span>UPDATED&nbsp;<span class="updated-date">2027.01</span>',
         'art_label': 'DOCUMENT · COLOPHON',
         'art_year': 'C<span>O</span>',
         'eyebrow': '§ — Editorial Policy',
@@ -74,7 +79,7 @@ BODY = {
         'period': 'Editorial Policy',
         'lead': 'This page explains how the articles on Photo Coordinates are made, how factual details '
                 'are checked, and what to keep in mind when reading them.',
-        'meta_row': [('Updated', '2026.08'), ('Site', 'Photo Coordinates'), ('Type', 'Policy')],
+        'meta_row': [('Updated', '2027.01'), ('Site', 'Photo Coordinates'), ('Type', 'Policy')],
         'sec_name': 'Editorial Policy',
         'paras': [
             'The articles on this site are built from museum, archive, and specialist sources. '
@@ -91,6 +96,13 @@ BODY = {
             'especially prone to error. If you are referring to this site for research, writing, or any '
             'other purpose that requires accuracy, please confirm the details against the primary '
             'sources in § SRC.',
+            'This site does not reproduce the works themselves. Many of them are protected by copyright, '
+            'and the images published by the institutions that hold them are the most reliable way to see '
+            'them. “View Works” on each photographer’s page links to the official pages of museums and other '
+            'institutions. What the site offers instead is a reading across sources: rather than relying '
+            'on any single one, it brings together the arguments of museums, universities, newspapers, magazines, '
+            'scholarly essays and the artists themselves, across countries and languages. It shows where they differ '
+            'as well as where they agree, and uses them to explain why a way of photographing emerged when it did.',
         ],
     },
 }
