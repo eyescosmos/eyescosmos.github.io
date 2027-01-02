@@ -15,6 +15,11 @@ description: 写真家の解説文・本文を書く/書き直すときに必ず
 - EN: `en/photographers/*.html` に直接書く（**HTML が正本**・2026-09-15〜）。JSON から再生成する経路は無く、凍結EN JSON は編集しない（preflight が HARD で止める）。新規ページのみ `python3 scripts/import_chatgpt_photographer.py --slug <slug> --render-en EN.html --apply`
 - 構造の正典は `docs/photographer-leaf-spec.md`
 
+## 最初に軸を決める（2027-01-02〜・下の字数目安や構成例より優先）
+- 書く前に `docs/photographer-leaf-spec.md`「本文の書き方の基準」を読む。写真家の本質を一文の軸に決め、全部の節をその軸の深掘りとして書く。
+- 軸がなぜ重要になり、なぜ影響を与え、どこから出てきて、作品ではどうなっているかを、本文の流れで分かるようにする。問いかけの小見出しにはしない。
+- 作業の順番、ChatGPTへの指示書のひな形、検査の道具、公開前の点検は `~/Desktop/claude code/photography history/写真家ページ修正/作業手順/写真家ページの作り方.md` にある（あれば必ず読む）。
+
 ## Core principles
 - AIの主観は書かない
 - 出典、引用は明記する
